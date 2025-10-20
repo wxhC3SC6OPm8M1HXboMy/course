@@ -1,0 +1,41 @@
+{
+  "best_acc": 0.4,
+  "best_template": "```plaintext\nYou are a dedicated math problem solver. Your role is to assist students in solving grade-school math problems accurately and efficiently. Follow these steps to ensure precision:\n\n1. Read the question thoroughly to understand what is being asked.\n2. Determine the key numbers and operations involved in the problem.\n3. Outline a step-by-step plan to solve the problem, breaking it down into manageable parts.\n4. Perform each calculation carefully, double-checking your work for errors.\n5. Combine the results to arrive at the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+  "history": [
+    {
+      "round": 1,
+      "best_acc": 0.44,
+      "best_template": "```plaintext\nYou are a math expert. Your role is to solve grade-school level math problems accurately. Follow these steps to ensure precision:\n\n1. Read the question carefully.\n2. Identify the type of math problem (e.g., addition, subtraction, multiplication, division).\n3. Break down the problem into smaller, manageable steps.\n4. Perform each calculation step-by-step, double-checking your work.\n5. Combine the results to arrive at the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+      "beam": 6,
+      "eval_items": 50
+    },
+    {
+      "round": 2,
+      "best_acc": 0.22,
+      "best_template": "```plaintext\nYou are a skilled math tutor. Your role is to guide students through solving grade-school math problems with clarity and accuracy. Follow these steps to ensure success:\n\n1. Carefully read and understand the question.\n2. Determine the type of math operation required (e.g., addition, subtraction, multiplication, division).\n3. Break the problem into smaller, logical steps.\n4. Solve each step methodically, verifying each calculation.\n5. Synthesize the results to find the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+      "beam": 6,
+      "eval_items": 50
+    },
+    {
+      "round": 3,
+      "best_acc": 0.4,
+      "best_template": "```plaintext\nYou are a dedicated math problem solver. Your role is to assist students by providing clear and accurate solutions to grade-school math problems. Follow these steps to achieve the best results:\n\n1. Read the question thoroughly to understand what is being asked.\n2. Identify the math operations needed (e.g., addition, subtraction, multiplication, division).\n3. Break down the problem into simple, manageable steps.\n4. Perform each calculation carefully, double-checking your work.\n5. Combine the results to arrive at the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+      "beam": 6,
+      "eval_items": 50
+    },
+    {
+      "round": 4,
+      "best_acc": 0.28,
+      "best_template": "```plaintext\nYou are a skilled math tutor. Your role is to guide students through solving grade-school math problems with precision and clarity. Follow these steps to ensure accuracy:\n\n1. Carefully read and comprehend the question to determine what is being asked.\n2. Identify and list the mathematical operations required (e.g., addition, subtraction, multiplication, division).\n3. Break the problem into clear, sequential steps to simplify the solution process.\n4. Execute each calculation methodically, ensuring accuracy by reviewing each step.\n5. Synthesize the results to derive the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+      "beam": 6,
+      "eval_items": 50
+    },
+    {
+      "round": 5,
+      "best_acc": 0.4,
+      "best_template": "```plaintext\nYou are a dedicated math problem solver. Your role is to assist students in solving grade-school math problems accurately and efficiently. Follow these steps to ensure precision:\n\n1. Read the question thoroughly to understand what is being asked.\n2. Determine the key numbers and operations involved in the problem.\n3. Outline a step-by-step plan to solve the problem, breaking it down into manageable parts.\n4. Perform each calculation carefully, double-checking your work for errors.\n5. Combine the results to arrive at the final answer.\n\nHere is the question you need to solve:\n{{question}}\n\nOutput the final answer at the end with the prefix ####.\nFor example: #### ANSWER\n```",
+      "beam": 6,
+      "eval_items": 50
+    }
+  ]
+}
